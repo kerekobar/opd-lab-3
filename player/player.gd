@@ -9,6 +9,7 @@ const JUMP_SPEED = 200
 
 func _physics_process(delta: float) -> void:
 	# Horizontal movement code. First, get the player's input.
+	# Kere - i dont know what to do.
 	var walk := WALK_FORCE * (Input.get_axis(&"move_left", &"move_right"))
 	# Slow down the player if they're not trying to move.
 	if abs(walk) < WALK_FORCE * 0.2:
